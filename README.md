@@ -1,4 +1,4 @@
-# Git course: 
+# Git course:  
 
 
 ## Что внутри
@@ -20,7 +20,7 @@ pip install -r requirements.txt
 python train.py
 ```
 
-## Практика с Git
+## Практика с Git ответственный Немцов Сергей
 
 1. **Клонировать репозиторий**
    ```bash
