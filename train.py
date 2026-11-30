@@ -5,7 +5,7 @@
 from sklearn.datasets import load_iris
 from sklearn.model_selection import train_test_split
 from sklearn.ensemble import RandomForestClassifier
-#ничего не менял, комментарий ради теста
+#ничего не менял, комментарий ради теста 
 
 def main():
     X, y = load_iris(return_X_y=True)
